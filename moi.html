@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="src/css/output.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icons?family=Material+Icons" rel="stylesheet">
+
+</head>
+<body class="bg-black">
+    <header>
+            <button class=" px-6 mt-3 hover:bg-gray-700 rounded-md"><a href="index.html" class="no-underline text-white text-5xl">←</a></button>
+    </header>
+    <div class="flex">
+        <div class="block w-1/2">
+            <h1 class="text-white text-5xl text-left font-medium my-48 ml-9 ">Je m'appelle Landry et depuis un certain moment je suis pationné par la création de site web.</h1>
+        </div>
+        <div class="block w-1/2">
+            <p class="text-white mt-96">Concernant mon parcours scolaire j'ai suivie une serie scientifique de 2017 à 2023, durant cette période j'ai obtenu un probatoire D et un baccalauréat D respectivement en 2022 et 2023. Suite à mon bacc j'ai eu à faire un an en Facultés des sciences physiques.<br>C'est donc, en 2024 que je me suis lancée dans l'informatique à l'IUT de Douala où , j'y ai acquéris plusieurs compétences en Génie Logiciel et de mes propres recherches</p>
+        </div>
+    </div>
+    <div class="block gap-10">
+        <h1 class="text-white text-center text-3xl font-bold mt-20 mb-10">Etat de progression sur les différents langages</h1>
+        <div class="flex ml-40 w-96 mb-3">
+            <h1 class="text-white mr-4">HTML</h1>
+            <div class="bg-blue-600 text-xs font-medium text-blue-100 text-center p-0.5 leading-none rounded-full transition-all duration-1000 ease-out" style="width: 0%;" id="barre-competence">95%</div>
+        </div>
+        <div class="flex ml-40 w-96 mb-3 ">
+            <h1 class="text-white mr-8">CSS</h1>
+            <div class="bg-blue-600 text-xs font-medium text-blue-100 text-center p-0.5 leading-none rounded-full transition-all duration-2000 ease-out" style="width: 0%;" id="barre1">90%</div>
+        </div>
+        <div class="flex ml-40 w-96 mb-3">
+            <h1 class="text-white mr-8">java</h1>
+            <div class="bg-blue-600 text-xs font-medium text-blue-100 text-center p-0.5 leading-none rounded-full transition-all duration-3000 ease-out" style="width: 0%;" id="barre2">20%</div>
+        </div>
+        <div class="flex ml-40 w-96 mb-3">
+            <h1 class="text-white mr-8">PHP</h1>
+            <div class="bg-blue-600 text-xs font-medium text-blue-100 text-center p-0.5 leading-none rounded-full transition-all duration-4000 ease-out" style="width: 0%;" id="barre3">20%</div>
+        </div>
+        <div class="flex ml-28 w-96 mb-3 ">
+            <h1 class="text-white mr-8">Tailwindcss</h1>
+            <div class="bg-blue-600 text-xs font-medium text-blue-100 text-center p-0.5 leading-none rounded-full transition-all duration-5000 ease-out" style="width: 0%;" id="barre4">80%</div>
+        </div>
+        <div class="flex ml-30 w-96 ">
+            <h1 class="text-white mr-8">javascript</h1>
+            <div class="bg-blue-600 text-xs font-medium text-blue-100 text-center p-0.5 leading-none rounded-full transition-all duration-6000 ease-out" style="width: 0%;" id="barre5">60%</div>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function(){
+            const competence = '95%';
+            const c1 = '90%';
+            const c2 = '20%';
+            const c3 = '20%';
+            const c4 = '80%';
+            const c5 = '60%';
+            const barre = document.getElementById('barre-competence');
+            const barre1 = document.getElementById('barre1');
+            const barre2 = document.getElementById('barre2');
+            const barre3 = document.getElementById('barre3');
+            const barre4 = document.getElementById('barre4');
+            const barre5 = document.getElementById('barre5');
+
+
+
+            setTimeout(()=>{
+            barre.style.width=competence;
+            barre1.style.width=c1;
+            barre2.style.width=c2;
+            barre3.style.width=c3;
+            barre4.style.width=c4;
+            barre5.style.width=c5;
+
+            },500);
+        })
+
+       
+    </script>
+</body> 
+</html>
